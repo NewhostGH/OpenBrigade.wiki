@@ -1,0 +1,1 @@
+OpenBrigade · GNU GPL v2 or later · [https://github.com/NewhostGH/OpenBrigade](https://github.com/NewhostGH/OpenBrigade) · Generated from `docs/` by `scripts/wiki.py`: edit the repository, not the wiki.
